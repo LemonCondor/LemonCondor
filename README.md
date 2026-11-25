@@ -23,6 +23,7 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/NASA-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA">
+  <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache">
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
   <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry">
   <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery">
@@ -47,6 +48,8 @@ On a blind replay against AWS Powertools, the hunter re-discovered two known bug
 
 | Project | Fix | Status |
 |---|---|---|
+| **Apache** Arrow Go | checked division `min / -1` returned a wrong value instead of an overflow error — [#1680](https://github.com/apache/arrow-go/pull/1680) | ✅ merged |
+| **Apache** Superset | KQL text before a multi-line string literal was lost, changing the executed query — [#45445](https://github.com/apache/superset/pull/45445) | ✅ merged |
 | **Kubernetes** git-sync | panic on a git config key without a value — [#1006](https://github.com/kubernetes/git-sync/pull/1006) | ✅ merged |
 | **Google** gVisor | ignored lock error in `Container.Update` — [#15632](https://github.com/google/gvisor/pull/15632) | ✅ merged |
 | **AWS** Powertools | AppSync Events wildcard route matched sibling channels — [#8546](https://github.com/aws-powertools/powertools-lambda-python/pull/8546) | ✅ merged |
