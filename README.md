@@ -64,7 +64,7 @@ On a blind replay against AWS Powertools, the hunter re-discovered two known bug
 | **Anchore** Syft | truncated pre-release versions in Go binaries — [#5422](https://github.com/anchore/syft/pull/5422) | ✅ merged |
 | **containerd** | devmapper `Mounts` swallowed the `GetSnapshot` error — [#14335](https://github.com/containerd/containerd/pull/14335) | ✅ merged |
 | **NASA** PO.DAAC l2ss-py | spatial subset returned no data for northern-hemisphere granules — [#465](https://github.com/podaac/l2ss-py/pull/465) | ✅ merged |
-| **Mozilla AI** any-llm | Bedrock, Anthropic and Ollama conversion fixes — [#1563](https://github.com/mozilla-ai/any-llm/pull/1563), [#1564](https://github.com/mozilla-ai/any-llm/pull/1564), [#1565](https://github.com/mozilla-ai/any-llm/pull/1565) | ✅ merged |
+| **Mozilla AI** any-llm | Bedrock, Anthropic, Ollama and SageMaker conversion fixes — [#1563](https://github.com/mozilla-ai/any-llm/pull/1563), [#1564](https://github.com/mozilla-ai/any-llm/pull/1564), [#1565](https://github.com/mozilla-ai/any-llm/pull/1565), [#1674](https://github.com/mozilla-ai/any-llm/pull/1674) | ✅ merged |
 | **GoReleaser** | nested Dockerfile `ARG` not expanded in the base image — [#7203](https://github.com/goreleaser/goreleaser/pull/7203) | ✅ merged |
 | **INSEE** pynsee | cache key mixed up `startPeriod`/`endPeriod` queries — [#311](https://github.com/InseeFrLab/pynsee/pull/311) | ✅ merged |
 
