@@ -29,6 +29,7 @@
   <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery">
   <img src="https://img.shields.io/badge/Pillow-11557C?style=flat-square&logo=python&logoColor=white" alt="Pillow">
   <img src="https://img.shields.io/badge/GoReleaser-00ADD8?style=flat-square&logo=go&logoColor=white" alt="GoReleaser">
+  <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white" alt="Home Assistant">
 </p>
 
 ---
@@ -65,6 +66,7 @@ On a blind replay against AWS Powertools, the hunter re-discovered two known bug
 | **containerd** | devmapper `Mounts` swallowed the `GetSnapshot` error — [#14335](https://github.com/containerd/containerd/pull/14335) | ✅ merged |
 | **NASA** PO.DAAC l2ss-py | spatial subset returned no data for northern-hemisphere granules — [#465](https://github.com/podaac/l2ss-py/pull/465) | ✅ merged |
 | **Mozilla AI** any-llm | Bedrock, Anthropic, Ollama and SageMaker conversion fixes — [#1563](https://github.com/mozilla-ai/any-llm/pull/1563), [#1564](https://github.com/mozilla-ai/any-llm/pull/1564), [#1565](https://github.com/mozilla-ai/any-llm/pull/1565), [#1674](https://github.com/mozilla-ai/any-llm/pull/1674) | ✅ merged |
+| **Home Assistant** | template timestamp filters raised on out-of-range values instead of returning the default — [#187312](https://github.com/home-assistant/core/pull/187312) | ✅ merged |
 | **GoReleaser** | nested Dockerfile `ARG` not expanded in the base image — [#7203](https://github.com/goreleaser/goreleaser/pull/7203) | ✅ merged |
 | **INSEE** pynsee | cache key mixed up `startPeriod`/`endPeriod` queries — [#311](https://github.com/InseeFrLab/pynsee/pull/311) | ✅ merged |
 
