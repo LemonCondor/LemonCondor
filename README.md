@@ -49,7 +49,8 @@ On a blind replay against AWS Powertools, the hunter re-discovered two known bug
 
 | Project | Fix | Status |
 |---|---|---|
-| **Apache** Arrow Go | checked division `min / -1` returned a wrong value instead of an overflow error — [#1680](https://github.com/apache/arrow-go/pull/1680) | ✅ merged |
+| **Apache** Arrow Go | checked division `min / -1` returned a wrong value instead of an overflow error — [#1680](https://github.com/apache/arrow-go/pull/1680); Flight SQL driver could not read unsigned, large or view string/binary columns — [#1687](https://github.com/apache/arrow-go/pull/1687) | ✅ merged |
+| **pgx** | after a pipeline error, later results got the field names and types of an earlier request — [#2738](https://github.com/jackc/pgx/pull/2738) | ✅ merged |
 | **Apache** Superset | KQL text before a multi-line string literal was lost, changing the executed query — [#45445](https://github.com/apache/superset/pull/45445) | ✅ merged |
 | **Kubernetes** git-sync | panic on a git config key without a value — [#1006](https://github.com/kubernetes/git-sync/pull/1006) | ✅ merged |
 | **Google** gVisor | ignored lock error in `Container.Update` — [#15632](https://github.com/google/gvisor/pull/15632) | ✅ merged |
